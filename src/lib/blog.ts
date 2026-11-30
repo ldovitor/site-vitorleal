@@ -639,4 +639,111 @@ export const BLOG_POSTS: BlogPost[] = [
     ],
     tratamentoRelacionado: "reabilitacao-oral",
   },
+  {
+    slug: "protese-protocolo-sobre-implantes-o-que-e",
+    title: "Prótese protocolo sobre implantes: o que é e como funciona",
+    metaDescription:
+      "Entenda o que é a prótese protocolo sobre implantes, para quem costuma ser considerada, as etapas gerais e os cuidados. Clínica Ortoface, Itajaí/SC.",
+    dataISO: "2026-11-30",
+    dataExibicao: "30 de novembro de 2026",
+    chamada: "Entenda o que é, as etapas e o que perguntar na avaliação",
+    relacionados: ["como-funciona-o-implante-dentario-passo-a-passo", "plano-de-tratamento-odontologico-o-que-deve-ter"],
+    resumo: "A prótese protocolo é uma prótese fixa apoiada em implantes para quem perdeu todos ou quase todos os dentes de uma arcada.",
+    respostaDireta:
+      "Prótese protocolo é uma prótese fixa, apoiada em implantes, que substitui os dentes de uma arcada. Ela costuma ser considerada por quem perdeu todos ou quase todos os dentes, ou por quem não se adapta à dentadura removível. Se ela é uma opção para o seu caso, quantos implantes seriam necessários e como seriam as etapas só é definido na avaliação, com exame clínico e exames de imagem.",
+    resumoRapido: [
+      "É uma prótese fixa apoiada em implantes, para substituir todos ou quase todos os dentes de uma arcada.",
+      "Costuma ser considerada por quem perdeu muitos dentes ou tem dificuldade com a dentadura removível.",
+      "A indicação depende do osso, da gengiva, da saúde geral e da mordida, avaliados caso a caso.",
+      "O tratamento é feito em etapas; o tempo total depende de cada caso.",
+      "Em casos selecionados, pode haver prótese provisória fixa perto da cirurgia; isso é definido na avaliação.",
+      "Higiene cuidadosa e consultas de manutenção fazem parte do tratamento.",
+    ],
+    corpo: [
+      {
+        paragrafos: [
+          "Quem perdeu muitos dentes, ou convive com uma dentadura que se movimenta, costuma ouvir falar em prótese protocolo. Este texto explica, de forma geral, o que ela é e o que esperar da conversa na avaliação. Não substitui o diagnóstico com o dentista.",
+        ],
+      },
+      {
+        titulo: "O que é a prótese protocolo",
+        paragrafos: [
+          "É uma prótese fixa que se apoia em implantes instalados no osso, em vez de se apoiar na gengiva. Ela substitui os dentes de uma arcada (superior, inferior ou as duas) e, depois de instalada, em geral só o dentista a retira, quando é preciso fazer manutenção.",
+          "Por isso ela é diferente da dentadura removível, que você tira para higienizar. Cada uma tem indicações, cuidados e limitações próprias, e a escolha é conversada na avaliação.",
+        ],
+      },
+      {
+        titulo: "Para quem costuma ser considerada",
+        paragrafos: ["De forma geral, a prótese protocolo costuma ser considerada por quem:"],
+        lista: [
+          "perdeu todos ou quase todos os dentes de uma arcada;",
+          "tem dentes restantes que, após avaliação, não têm indicação de ser mantidos;",
+          "usa dentadura que se movimenta e atrapalha a mastigação ou a fala.",
+        ],
+      },
+      {
+        titulo: "O que decide se é uma opção para você",
+        paragrafos: [
+          "Nem todo caso comporta esse tipo de prótese. O dentista avalia, com exames de imagem e exame clínico:",
+        ],
+        lista: [
+          "a quantidade e a qualidade do osso nas regiões onde os implantes seriam instalados;",
+          "a saúde da gengiva e dos dentes que ainda existem;",
+          "a mordida e a forma como você mastiga;",
+          "a saúde geral e hábitos que podem influenciar a cicatrização, como o cigarro.",
+        ],
+      },
+      {
+        titulo: "As etapas, em linhas gerais",
+        paragrafos: [
+          "Cada caso tem a sua sequência, mas o caminho costuma passar por estas etapas:",
+        ],
+        lista: [
+          "avaliação, exames de imagem e plano de tratamento explicado antes de começar;",
+          "preparo da boca, quando necessário (por exemplo, tratar a gengiva ou remover dentes sem indicação de permanência);",
+          "cirurgia para instalar os implantes;",
+          "período de cicatrização, em que o osso se integra aos implantes;",
+          "provas e ajustes da prótese: encaixe, mordida e fala;",
+          "instalação da prótese final e orientação de higiene.",
+        ],
+      },
+      {
+        titulo: "E a prótese provisória?",
+        paragrafos: [
+          "Em casos selecionados, quando a avaliação clínica e os exames permitem, pode ser indicada uma prótese provisória fixa no período próximo à cirurgia. Isso depende do osso disponível e da estabilidade dos implantes, e é definido caso a caso, na avaliação. Quando não é indicada, o planejamento prevê como será o período de cicatrização.",
+        ],
+      },
+      {
+        titulo: "Quanto tempo leva",
+        paragrafos: [
+          "Depende de cada caso: da quantidade de osso, da cicatrização, do tipo de prótese e das provas necessárias. O tempo previsto é explicado na avaliação, depois do diagnóstico, e não por mensagem.",
+        ],
+      },
+      {
+        titulo: "Cuidados e manutenção",
+        paragrafos: [
+          "A prótese fixa sobre implantes exige higiene cuidadosa, inclusive nas regiões por baixo e ao redor da prótese, com as orientações e os materiais indicados pelo dentista. Também fazem parte do tratamento as consultas de manutenção regulares, em que o dentista examina a prótese, a gengiva e os implantes. Hábitos como o cigarro e o ranger de dentes podem influenciar o resultado e são conversados no planejamento.",
+        ],
+      },
+      {
+        titulo: "Perguntas para levar à avaliação",
+        paragrafos: [],
+        lista: [
+          "A prótese protocolo é uma opção para o meu caso? Por quê?",
+          "Existem outras alternativas, e o que cada uma envolve?",
+          "Quais são as etapas e o tempo previsto para o meu caso?",
+          "Pode haver prótese provisória fixa no meu caso, ou como será o período de cicatrização?",
+          "Quais cuidados de higiene e quais consultas de manutenção eu terei?",
+          "Como e quando os valores serão apresentados?",
+        ],
+      },
+      {
+        titulo: "Como isso funciona na Clínica Ortoface",
+        paragrafos: [
+          "Na Clínica Ortoface, em Itajaí/SC, o Dr. Vitor Leal (CRO-SC 20602) conversa pessoalmente com você na avaliação, explica o diagnóstico e as opções e só então apresenta o plano de tratamento. Atendemos também pacientes de Balneário Camboriú e região. Cada pessoa tem uma situação diferente, e a indicação é sempre definida na avaliação clínica.",
+        ],
+      },
+    ],
+    tratamentoRelacionado: "protese-protocolo-sobre-implante",
+  },
 ];
